@@ -1,0 +1,11 @@
+{
+  "name": "rootaan-travel-connector",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Read-only travel data budgeting, itinerary changes and eSIM coverage checks for travel planners and MCP clients",
+  "type": "module",
+  "license": "UNLICENSED",
+  "exports": "./index.mjs",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test test/*.test.mjs", "demo": "node examples/demo.mjs", "start": "node server.mjs" }
+}

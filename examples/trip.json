@@ -1,0 +1,15 @@
+{
+  "legs": [
+    {"country":"JP","start":"2027-01-02","end":"2027-01-08","gb":7},
+    {"country":"TW","start":"2027-01-09","end":"2027-01-09","gb":1}
+  ],
+  "previous": [{"country":"JP","start":"2027-01-02","end":"2027-01-08","gb":7}],
+  "owned": [{"countries":["JP"],"start":"2027-01-02","end":"2027-01-08","gb":7}],
+  "expensesUSD":720.50,
+  "budgetUSD":750,
+  "device":"ready",
+  "needsVoice":false,
+  "hotspot":false,
+  "lang":"en",
+  "quote":false
+}
